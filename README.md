@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey, I'm Connor
 
-<!--
-**CVZed/CVZed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build things with Claude Code and ship them.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [NutriSense](https://github.com/CVZed/nutrisense)
+A health intelligence app that surfaces connections between what you consume, 
+how you move, and how your body and mind respond. Logs food via natural language, 
+photo, or barcode scan. Claude analyzes patterns across food, activity, biometrics, 
+and mood to surface insights across all dimensions simultaneously.
+
+`Claude API` `Supabase` `Vercel` `Open Food Facts API` `USDA FoodData Central`
+
+### [cvanderzalm.com](https://cvanderzalm.com)
+Personal site.
+
+## Stack I reach for
+Claude Code · Claude API · Supabase · Vercel · GitHub
+
+## Background
+15 years in enterprise finance systems. Now applying that to building things.
