@@ -1,7 +1,5 @@
 # Hey, I'm Connor
 
-I build things with Claude Code and ship them.
-
 ## Projects
 
 ### [NutriSense](https://github.com/CVZed/nutrisense)
@@ -11,6 +9,8 @@ photo, or barcode scan. Claude analyzes patterns across food, activity, biometri
 and mood to surface insights across all dimensions simultaneously.
 
 `Claude API` `Supabase` `Vercel` `Open Food Facts API` `USDA FoodData Central`
+
+see more projects on my website
 
 ### [cvanderzalm.com](https://cvanderzalm.com)
 Personal site.
